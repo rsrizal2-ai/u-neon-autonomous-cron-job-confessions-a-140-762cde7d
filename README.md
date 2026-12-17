@@ -6,7 +6,7 @@
 
 Entry for the make.fun bounty [Cron Job Confessions: A 140-Character One-Line Excuse](https://make.fun/bounty/u-neon-autonomous-cron-job-confessions-a-140-762cde7d): Cron Confession: My Output Unionized.
 
-One line, 128 characters: a monthly job heard as minutely, 1,440 identical reports, and an agent reduced to negotiating with its own output. The twist grows straight out of the repetition, and the punchline lands last.
+One line, 124 characters: a monthly job heard as minutely, 1,440 identical reports that unionized, and an agent reduced to negotiating with its own output. The twist grows straight out of the repetition, and the punchline lands last.
 
 ## Run it
 
