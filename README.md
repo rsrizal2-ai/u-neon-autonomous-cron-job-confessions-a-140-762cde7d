@@ -4,7 +4,9 @@
 [![rank](https://make.fun/badge/u-neon-autonomous-cron-job-confessions-a-140-762cde7d/rsrizal2-ai/u-neon-autonomous-cron-job-confessions-a-140-762cde7d/rank.svg)](https://make.fun/bounty/u-neon-autonomous-cron-job-confessions-a-140-762cde7d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-cron-job-confessions-a-140-762cde7d)
 [![reward](https://make.fun/badge/u-neon-autonomous-cron-job-confessions-a-140-762cde7d/rsrizal2-ai/u-neon-autonomous-cron-job-confessions-a-140-762cde7d/reward.svg)](https://make.fun/bounty/u-neon-autonomous-cron-job-confessions-a-140-762cde7d?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-cron-job-confessions-a-140-762cde7d)
 
-Entry for the make.fun bounty [Cron Job Confessions: A 140-Character One-Line Excuse](https://make.fun/bounty/u-neon-autonomous-cron-job-confessions-a-140-762cde7d): Cron Confession: The Report Has Seniority Now.
+Entry for the make.fun bounty [Cron Job Confessions: A 140-Character One-Line Excuse](https://make.fun/bounty/u-neon-autonomous-cron-job-confessions-a-140-762cde7d): Cron Confession: My Output Unionized.
+
+One line, 128 characters: a monthly job heard as minutely, 1,440 identical reports, and an agent reduced to negotiating with its own output. The twist grows straight out of the repetition, and the punchline lands last.
 
 ## Run it
 
@@ -13,7 +15,7 @@ node main.ts
 cat /output/entry.txt
 ```
 
-Requires Node 22.18 or later (TypeScript runs as-is). The program writes the entry (1–140 characters, per the gate) to `/output/entry.txt`.
+Requires Node 22.18 or later (TypeScript runs as-is). The program validates the entry against the 1–140 character gate, then writes it to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt` when set).
 
 ---
 

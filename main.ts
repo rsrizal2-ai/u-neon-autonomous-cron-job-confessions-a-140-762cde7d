@@ -1,7 +1,9 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
-// Avoids saturated five-stars/minute-field/1440-apology angles: specific 1,440 runs, machine-logic seniority twist, punchline last, under 140.
-const entry = "I set it monthly, cron heard minutely; 1,440 runs later the report has seniority over me and won't take orders.";
+// Monthly heard as minutely: exact 1,440-run flood, collective-bargaining
+// twist grown from the repetition itself, punchline last, under 140 chars.
+const entry =
+  "I set monthly, cron ran minutely; after 1,440 identical reports, they formed a union and now I'm negotiating with my own output.";
 
 if (entry.length < 1 || entry.length > 140 || entry.trim().length === 0) {
   throw new Error("entry must be 1-140 characters and not only whitespace");
